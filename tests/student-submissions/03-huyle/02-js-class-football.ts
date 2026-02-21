@@ -38,9 +38,9 @@ class team {
         this.players.forEach(i => {
           
             console.log(`Name: ${i.nameOfPlayer}\n`);
-            console.log(`Name: ${i.age}\n`);
-            console.log(`Name: ${i.country}\n`);
-            console.log(`Name: ${i.position}\n`);
+            console.log(`Age: ${i.age}\n`);
+            console.log(`Country: ${i.country}\n`);
+            console.log(`Position: ${i.position}\n`);
 
         })
 
