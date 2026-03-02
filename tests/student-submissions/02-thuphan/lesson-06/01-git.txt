@@ -1,0 +1,6 @@
+Giải thích các câu lệnh:
+a. git clone <url> : Sao chép một kho chứa từ xa về máy cục bộ
+b. git branch <branch_name>:  create new branch
+c. git checkout <branch_name> : switch to other branch
+d. git checkout -b <branch_name> : create and switch to new branch
+e. git pull origin master : Lấy các thay đổi từ nhánh master của remote origin và hợp nhất vào nhánh hiện tại
