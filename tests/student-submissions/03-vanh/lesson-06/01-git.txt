@@ -1,0 +1,6 @@
+1. git clone <url>: sao chép toàn bộ mã nguồn, các nhánh và lịch sử của một kho lưu trữ từ máy chủ về máy tính cá nhân
+2. git branch <branch_name>: tạo một nhánh mới từ commit hiện tại
+3. git checkout <branch_name>: dùng để di chuyển qua lại giữa các nhánh đang tồn tại 
+4. git checkout -b <branch_name>: là lệnh kết hợp -> vừa tạo nhánh mới vừa chuyển sang nhánh đó ngay lập tức
+5. git pull origin master: lấy các thay đổi mới nhất từ remote và tự động gộp vào nhánh hiện tại. Đây là sự kết hợp của `git fetch` và `git merge`.
+
