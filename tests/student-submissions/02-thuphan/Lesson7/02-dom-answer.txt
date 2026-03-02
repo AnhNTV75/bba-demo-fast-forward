@@ -1,0 +1,76 @@
+Giả sử bạn đang đứng tại vị trí của
+//div[@id='child']. Hãy liệt kê:
+
+a. Các phần tử con (child)
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required="">
+- Cách check: //div[@id='child']/child::*
+
+
+b. Các phần tử cha (parent)
+    <form id="registrationForm"></form>
+- Cách check: //div[@id='child']/parent::*
+
+
+c. Các phần tử hậu duệ (descendant)
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required="">
+- Cách check: //div[@id='child']/descendant::*
+
+
+d. Các phần tử tổ tiên (ancestor)
+    <form id="registrationForm"></form>
+- Cách check: //div[@id='child']/ancestor::*
+
+
+e. Các phần tử anh em (sibling)
+    <div class="form-group" id="parent"></div>
+    <div class="form-group"></div>
+    <div class="form-group"></div>
+    <div class="form-group"></div>
+- Cách check: //div[@id='child']/preceding-sibling::* | //div[@id='child']/following-sibling::*
+
+
+f. Các phần tử phía sau (following)
+    <div class="form-group"> </div>
+    <label for="gender">Gender:</label>
+    <div style="width: 70%; display: flex; justify-content: space-between;"></div>
+    <div></div>
+    <input type="radio" id="male" name="gender" value="male">
+    <label nostyle="" for="male">Male</label>
+    <div></div>
+    <input type="radio" id="female" name="gender" value="female">
+    <label nostyle="" for="female">Female</label>
+    <div class="form-group">
+    <label for="hobbies">Hobbies:</label>
+    <div style="width: 70%; display: flex; flex-wrap: wrap; justify-content: space-between;"></div>
+    <div></div>
+    <input type="checkbox" id="reading" name="hobbies" value="reading">
+    <label nostyle="" for="reading">Reading</label>
+    <div></div>
+    <input type="checkbox" id="traveling" name="hobbies" value="traveling">
+    <label nostyle="" for="traveling">Traveling</label>
+    <div></div>
+    <input type="checkbox" id="cooking" name="hobbies" value="cooking">
+    <label nostyle="" for="cooking">Cooking</label>
+    <div class="form-group"></div>
+    <button type="submit">Register</button>
+- số lượng node: 23
+- Cách check: //div[@id='child']/following::*
+g. Các phần tử phía trước (preceding)
+    <div class="form-group" id="parent"></div>
+    <label for="username" id="preceding">Username:</label>
+    <input type="text" id="username" name="username" required="">
+- Cách check: //div[@id='child']/preceding::*
+
+
+h. Các phần tử anh em phía sau cùng cấp (following-sibling)
+    <div class="form-group"></div>
+    <div class="form-group"></div>
+    <div class="form-group"></div>
+- Cách check: //div[@id='child']/following-sibling::*
+
+
+i. Các phần tử anh em phía trước cùng cấp (preceding-sibling)
+    <div class="form-group" id="parent"></div>
+- Cách check: //div[@id='child']/preceding-sibling::*
