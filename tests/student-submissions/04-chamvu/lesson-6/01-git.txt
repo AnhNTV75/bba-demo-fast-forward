@@ -1,0 +1,17 @@
+a. git clone <url>
+dùng để sao chép repository từ github về local
+
+b. git branch <branch_name>
+dùng để tạo một nhánh mới nhưng vẫn ở nhánh main, chứ không tự động chuyển sang nhánh đó
+
+c. git checkout <branch_name>
+dùng để chuyển đổi giữa các nhánh với nhau 
+
+d. git checkout -b <branch_name>
+dùng để tạo mới nhánh đồng thời chuyển sang nhánh đó ngay lập tức 
+
+e. git pull origin master
+- dùng để update code từ nhánh master về nhánh đang đứng ở local, để đảm bảo code là mới nhất
+kết hợp giữa 2 hành động:
+- fetch: tải code mới từ server về 
+- merge: gộp code đó vào code hiện tại trên máy 
