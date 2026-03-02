@@ -1,0 +1,34 @@
+Giả sử có 1 folder demo mới được tạo ra. Hãy liệt kê các file theo từng vùng sau khi thao tác
+các lệnh sau:
+a. Chạy lệnh git init
+Local: 
+Working Directory: folder demo
+Staging Area: 
+Repository: 
+
+b. Tạo file file1.txt, file2.txt, oops/file3.txt.
+Local:
+Working Directory: file1.txt, file2.txt, file3.txt
+Staging Area: 
+Repository: 
+
+c. Thêm file .gitignore, thêm vào 2 dòng:
+i. file1.txt
+ii. oops/
+Local: 
+Working Directory: file1.txt, file2.txt, file3.txt, .gitignore
+Staging Area: 
+Repository: 
+
+d. Chạy lệnh: git add .
+Local: 
+Working Directory: file1.txt, file3.txt
+Staging Area: file2.txt, .gitignore
+Repository: 
+
+e. Chạy lệnh: git commit -m"init project"
+Local: 
+Working Directory: file1.txt, file3.txt, .gitignore
+Staging Area: 
+Repository: file2.txt
+(message: "init project")
