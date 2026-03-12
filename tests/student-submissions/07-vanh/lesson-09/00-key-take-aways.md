@@ -14,7 +14,7 @@ Là các chọn phổ biến dựa trên các thuộc tính kỹ thuật của p
     - Ưu điểm: Tốc độ thực thi nhanh vì được trình duyệt hỗ trợ trực tiếp 
     - Nhược điểm: Khó tìm ngược lên phần tử cha (Parent) và dễ bị lỗi nếu dev đổi ID/ Class trong code HTML
 
-### III. XPath Selector (lựa chọn cuối cùng)
+## III. XPath Selector (lựa chọn cuối cùng)
 Sử dụng đường dẫn cây thư mục (DOM) để tìm phần tử 
     - Cú pháp: //div[@id='user'],...
     - Ưu điểm: Rất mạnh mẽ, có thể tìm dựa trên các mối quan hệ phức tạp
@@ -27,3 +27,8 @@ Sử dụng đường dẫn cây thư mục (DOM) để tìm phần tử
     | **Tốc độ thực thi** | Nhanh | Rất nhanh (Native) | Chậm nhất |
     | **Dễ đọc/Bảo trì** | Rất dễ (Giống ngôn ngữ tự nhiên) | Dễ | Khó (Cú pháp phức tạp) |
     | **Khả năng tìm ngược** | Có (Dùng `..`) | Không (Mặc định) | Rất mạnh (`/..`) |
+
+## Git commands
+- Để merge nhánh, dùng lệnh git merge <ten_nhanh_can_merge>
+- Để rebase nhánh, dùng lệnh: git rebase <ten_nhanh_can_rebase>
+- Để squash 3 commit gần nhất, dùng lệnh: git rebase -i HEAD~3
