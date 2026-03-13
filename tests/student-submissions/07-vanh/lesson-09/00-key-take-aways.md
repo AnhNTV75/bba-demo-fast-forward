@@ -32,3 +32,10 @@ Sử dụng đường dẫn cây thư mục (DOM) để tìm phần tử
 - Để merge nhánh, dùng lệnh git merge <ten_nhanh_can_merge>
 - Để rebase nhánh, dùng lệnh: git rebase <ten_nhanh_can_rebase>
 - Để squash 3 commit gần nhất, dùng lệnh: git rebase -i HEAD~3
+
+## Bài học rút ra 
+- Dùng SSH : Dùng HTTP lỗi 403 và Token (thực tế sẽ luôn dùng SSH)
+- Dùng lệnh git log --oneline --graph để kiểm soát mình đang ở đâu
+- :wq thoát ra khi gặp màn hình đen lúc merge 
+- Dùng Merge khi muốn giữ lịch sử đầy đủ 
+- Dùng Rebase khi làm việc cá nhân or muốn làm sạch commit rác 
